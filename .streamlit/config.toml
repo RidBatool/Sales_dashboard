@@ -1,0 +1,8 @@
+[server]
+headless = true
+maxUploadSize = 500
+enableXsrfProtection = true
+enableCORS = true
+
+[client]
+showErrorDetails = true

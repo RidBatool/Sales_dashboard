@@ -107,11 +107,6 @@ for i, (filename, label) in enumerate(INPUT_FIELDS):
         )
 
 st.header("3. Generate")
-generate = st.button(
-    "⚡ Generate Result.xlsx + This Year Sales with Today's Input",
-    type="primary",
-    use_container_width=True,
-)
 
 def valid_file(name: str) -> bool:
     return Path(name).suffix.lower() in ALLOWED_EXTENSIONS
